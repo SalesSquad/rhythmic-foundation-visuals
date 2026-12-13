@@ -1,0 +1,16 @@
+{
+  "schema": "agents.capabilities/v1",
+  "capabilities": [
+    {
+      "id": "rhythmic-foundation-visuals.gallery-concepts",
+      "summary": "Read the four public art direction briefs in the project’s Gallery Concepts section.",
+      "module": "README.md",
+      "operation": "Use the documented briefs as descriptive creative references only. No generator, inference job, asset bundle or license approval is implied.",
+      "evidence": [
+        "docs/agent/README.md"
+      ],
+      "accepts": [],
+      "produces": []
+    }
+  ]
+}
